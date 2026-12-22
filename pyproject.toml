@@ -1,0 +1,20 @@
+[project]
+name = "ai-agents-gakushuu"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hari", email = "43744019+chibahari@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyterlab>=4.7.0",
+    "openai>=3.74.1",
+]
+
+[project.scripts]
+ai-agents-gakushuu = "ai_agents_gakushuu:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
